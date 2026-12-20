@@ -11,26 +11,26 @@
     <string name="wind_direction_south_east">SE</string>
     <string name="wind_direction_south_south_east">SSE</string>
     <string name="wind_direction_south">S</string>
-    <string name="wind_direction_south_south_west">SSW</string>
-    <string name="wind_direction_south_west">SW</string>
-    <string name="wind_direction_west_south_west">WSW</string>
-    <string name="wind_direction_west">W</string>
-    <string name="wind_direction_west_north_west">WNW</string>
-    <string name="wind_direction_north_west">NW</string>
-    <string name="wind_direction_north_north_west">NNW</string>
+    <string name="wind_direction_south_south_west">SSV</string>
+    <string name="wind_direction_south_west">SV</string>
+    <string name="wind_direction_west_south_west">VSV</string>
+    <string name="wind_direction_west">V</string>
+    <string name="wind_direction_west_north_west">VNV</string>
+    <string name="wind_direction_north_west">NV</string>
+    <string name="wind_direction_north_north_west">NNV</string>
 
     <!-- Wind strength - Beaufort -->
     <string name="beaufort_calm">Calm (0)</string>
-    <string name="beaufort_light_air">Light air (1)</string>
-    <string name="beaufort_light_breeze">Light breeze (2)</string>
-    <string name="beaufort_gentle_breeze">Gentle breeze (3)</string>
-    <string name="beaufort_moderate_breeze">Moderate breeze (4)</string>
-    <string name="beaufort_fresh_breeze">Fresh breeze (5)</string>
-    <string name="beaufort_strong_breeze">Strong breeze (6)</string>
-    <string name="beaufort_high_wind">High wind (7)</string>
-    <string name="beaufort_gale">Gale (8)</string>
-    <string name="beaufort_strong_gale">Strong gale (9)</string>
-    <string name="beaufort_storm">Storm (10)</string>
-    <string name="beaufort_violent_storm">Violent storm (11)</string>
-    <string name="beaufort_hurricane">Hurricane (12)</string>
+    <string name="beaufort_light_air">Adiere ușoară (1)</string>
+    <string name="beaufort_light_breeze">Briză ușoară (2)</string>
+    <string name="beaufort_gentle_breeze">Vânt slab (3)</string>
+    <string name="beaufort_moderate_breeze">Vânt moderat (4)</string>
+    <string name="beaufort_fresh_breeze">Vânt tare (5)</string>
+    <string name="beaufort_strong_breeze">Vânt foarte tare (6)</string>
+    <string name="beaufort_high_wind">Vânt puternic (7)</string>
+    <string name="beaufort_gale">Vânt foarte puternic (8)</string>
+    <string name="beaufort_strong_gale">Furtună (9)</string>
+    <string name="beaufort_storm">Furtună puternică (10)</string>
+    <string name="beaufort_violent_storm">Furtună violentă (11)</string>
+    <string name="beaufort_hurricane">Uragan (12)</string>
 </resources>

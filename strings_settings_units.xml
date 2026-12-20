@@ -2,46 +2,46 @@
 <!-- Do not delete any blank lines -->
 <resources>
     <!-- Settings/Units -->
-    <string name="settings_title_units">Units</string>
-    <string name="setting_lengthUnits">Length units</string>
-    <string name="setting_speedUnits">Speed units</string>
-    <string name="setting_tempUnits">Temperature units</string>
-    <string name="setting_showTempAsInteger">Show temperature only as an integer</string>
-    <string name="setting_pressureUnits">Pressure units</string>
-    <string name="setting_auto_detect_location">Detect Location</string>
-    <string name="setting_differentiateDaysByTint">Differentiate Days with Color</string>
+    <string name="settings_title_units">Unități</string>
+    <string name="setting_lengthUnits">Unități de lungime</string>
+    <string name="setting_speedUnits">Unități de viteză</string>
+    <string name="setting_tempUnits">Unități de temperatură</string>
+    <string name="setting_showTempAsInteger">Afișează temperatura doar ca număr întreg</string>
+    <string name="setting_pressureUnits">Unități de presiune</string>
+    <string name="setting_auto_detect_location">Detectarea locației</string>
+    <string name="setting_differentiateDaysByTint">Diferențiați zilele cu ajutorul culorilor</string>
 
-    <string name="setting_unit_mps">Meters per second (m/s)</string>
-    <string name="setting_unit_kph">Kilometers per hour (kph)</string>
-    <string name="setting_unit_mph">Miles per hour (mph)</string>
-    <string name="setting_unit_bft">Beaufort wind scale (bft)</string>
-    <string name="setting_unit_kn">Knots (kn)</string>
+    <string name="setting_unit_mps">Metri pe secundă (m/s)</string>
+    <string name="setting_unit_kph">Kilometri pe oră (km/h)</string>
+    <string name="setting_unit_mph">Mile pe oră (mi/h)</string>
+    <string name="setting_unit_bft">Scara de vânt Beaufort (bf)</string>
+    <string name="setting_unit_kn">Noduri (kt)</string>
     <string name="setting_unit_Celsuis">Celsius</string>
     <string name="setting_unit_Fahrenheit">Fahrenheit</string>
     <string name="setting_unit_Kelvin">Kelvin</string>
 
-    <string name="setting_unit_mm">Millimeters (mm)</string>
-    <string name="setting_unit_in">Inches (in)</string>
+    <string name="setting_unit_mm">Milimetri (mm)</string>
+    <string name="setting_unit_in">Ţol (in)</string>
 
     <string name="setting_unit_hpa">hPa/mBar</string>
     <string name="setting_unit_kpa">kPa</string>
     <string name="setting_unit_mmhg">mm Hg</string>
-    <string name="setting_unit_inhg">in Hg</string>
+    <string name="setting_unit_inhg">în Hg</string>
 
     <string name="speed_unit_mps">m/s</string>
-    <string name="speed_unit_kph">kph</string>
-    <string name="speed_unit_mph">mph</string>
-    <string name="speed_unit_kn">kn</string>
+    <string name="speed_unit_kph">km/h</string>
+    <string name="speed_unit_mph">mi/h</string>
+    <string name="speed_unit_kn">kt</string>
 
     <string name="pressure_unit_hpa">hPa/mBar</string>
     <string name="pressure_unit_kpa">kPa</string>
     <string name="pressure_unit_mmhg">mm Hg</string>
-    <string name="pressure_unit_inhg">in Hg</string>
+    <string name="pressure_unit_inhg">în Hg</string>
 
-    <string name="uvi_no_info">No Info</string>
-    <string name="uvi_low">Low</string>
-    <string name="uvi_moderate">Moderate</string>
-    <string name="uvi_high">High</string>
-    <string name="uvi_very_high">Very High</string>
-    <string name="uvi_extreme">Extreme</string>
+    <string name="uvi_no_info">Nicio informație</string>
+    <string name="uvi_low">Scăzut</string>
+    <string name="uvi_moderate">Moderat</string>
+    <string name="uvi_high">Ridicat</string>
+    <string name="uvi_very_high">Foarte Ridicat</string>
+    <string name="uvi_extreme">Extrem</string>
 </resources>
